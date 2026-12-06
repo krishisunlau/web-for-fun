@@ -1,0 +1,9 @@
+{
+  "name": "tiny-world",
+  "version": "1.0.0",
+  "description": "a tiny world of mini games",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
